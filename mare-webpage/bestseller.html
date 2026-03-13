@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maré Swimwear</title>
+
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="CSS/main.css" />
+    <link rel="stylesheet" href="CSS/pages/home.css" />
+    <link rel="stylesheet" href="CSS/pages/bestseller.css" />
+    <link rel="stylesheet" href="CSS/pages/shopping-cart.css" />
+    <link rel="stylesheet" href="CSS/responsive design/<1000px.css" />
+    <link rel="stylesheet" href="CSS/responsive design/<2000px.css" />
+
+    <!-- JavaSript -->
+    <script src="JavaScript/main.js" defer></script>
+    <script src="JavaScript/shopping-cart.js" defer></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Beth+Ellen&family=Climate+Crisis:YEAR@1979&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bestseller-page">
+    <header>
+      <nav class="navigation-bar">
+        <!-- left: burger menu icon -->
+        <ul class="nav-left">
+          <li>
+            <a href="javascript:void(0)" onclick="openNav()">
+              <img src="icons /burger-menu.svg" alt="menu-icon" />
+            </a>
+          </li>
+        </ul>
+
+        <!-- center: logo -->
+        <a href="index.html" class="logo">
+          <img src="Images/maré-logotype.svg" alt="logo" />
+        </a>
+
+        <!-- right: shopping cart & search function -->
+        <ul class="nav-right">
+          <li>
+            <a href="search.html"
+              ><img src="icons /search-lense.svg" alt="search-icon"
+            /></a>
+          </li>
+          <li>
+            <a href="shopping-cart.html"
+              ><img
+                src="icons /shopping-cart.svg"
+                alt="shopping-cart-icon"
+                class="shopping-cart-icon"
+            /></a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- MENU OVERLAY https://www.w3schools.com/howto/howto_js_fullscreen_overlay.asp -->
+      <div class="menu-dim-layer"></div>
+      <div id="menuOverlay" class="menu-overlay">
+        <!-- Close Button -->
+        <a href="javascript:void(0)" class="close-nav" onclick="closeNav()">
+          <img src="icons /x-icon.svg" alt="close menu" class="close-icon" />
+        </a>
+
+        <!-- Overlay Content -->
+        <div class="menu-overlay-content">
+          <a href="#" class="overlay-menu">NEW ARRIVALS</a>
+          <a href="bestseller.html" class="overlay-menu">BESTSELLER</a>
+          <a href="#" class="overlay-menu"
+            >SHOP
+            <img
+              src="icons /chevron-down.svg"
+              alt="chevron-down"
+              class="chevron-toggle"
+            />
+          </a>
+          <div class="submenu">
+            <a href="#">Bikini Tops</a>
+            <a href="#">Bikini Bottoms</a>
+            <a href="#">Onepieces</a>
+          </div>
+          <a href="#" class="overlay-menu"
+            >COLLECTIONS
+            <img
+              src="icons /chevron-down.svg"
+              alt="chevron-down"
+              class="chevron-toggle"
+            />
+          </a>
+          <div class="submenu">
+            <a href="#">Summer 2026</a>
+            <a href="#">Beach Essetials</a>
+            <a href="#">Coastal Classics</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-container">
+        <img
+          src="Images/hero-section2.jpg"
+          alt="main-background"
+          class="main-image"
+        />
+        <div class="hero-overlay">
+          <h3>BESTSELLER</h3>
+        </div>
+      </section>
+
+      <!-- Product Display Section -->
+      <section class="product-grid">
+        <!-- Product 1 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /aria-bikini.jpg"
+              alt="aria triangle bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /aria-bikini2.jpg"
+              alt="aria triangle bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Aria Triangle Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /emma-bikini2.jpg"
+              alt="emma bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /emma-bikini.jpg"
+              alt="emma bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Emma Scoop Neck Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /guilia-bikini.jpg"
+              alt="guilia bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /guilia-bikini2.jpg"
+              alt="guilia bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Giulia Scoop Neck Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /flora-bikini.jpg"
+              alt="flora bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /flora-bikini3.jpg"
+              alt="flora bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-info">
+            <p class="product-name">Flora Scoop Neck Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /kira-swimsuit.jpg"
+              alt="kira swimsuit"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /kira-swimsuit2.jpg"
+              alt="kira swimsuit"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Kira Swimsuit</p>
+            <p class="product-price">69,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /sienna-bikini.jpg"
+              alt="sienna bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /sienna-bikini2.jpg"
+              alt="sienna bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Sienna Bandeau Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /gina-bikini.jpg"
+              alt="gina bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /gina-bikini2.jpg"
+              alt="gina bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Gina Balconette Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /cora-bikini.jpg"
+              alt="cora bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /cora-bikini2.jpg"
+              alt="cora bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Cora Balconette Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /dara-bikini.jpg"
+              alt="dara bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /dara-bikini2.jpg"
+              alt="dara bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Dara Triangle Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 10 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /isabelle-bikini.jpg"
+              alt="isabelle bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /isabelle-bikini2.jpg"
+              alt="isabelle bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Isabelle Scoop Neck Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 11 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /nova-bikini.jpg"
+              alt="nova bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /nova-bikini2.jpg"
+              alt="nova bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Nova Bandeau Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 12 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /clara-bikini.jpg"
+              alt="clara bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /clara-bikini2.jpg"
+              alt="clara bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Clara Balconette Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 13 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /maya-swimsuit.jpg"
+              alt="maya swimsuit"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /maya-swimsuit2.jpg"
+              alt="maya swimsuit"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Maya Swimsuit</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 14 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /emilia-bikini.jpg"
+              alt="emilia bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /emilia-bikini2.jpg"
+              alt="emilia bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Emilia Bandeau Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 15 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /selena-bikini.jpg"
+              alt="selena bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /selena-bikini2.jpg"
+              alt="selena bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Selena Triangle Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+
+        <!-- Product 16 -->
+        <div class="product-display">
+          <div class="product-image">
+            <img
+              src="Images/bestseller /isla-bikini.jpg"
+              alt="isla bikini"
+              class="front"
+            />
+            <img
+              src="Images/bestseller /isla-bikini2.jpg"
+              alt="isla bikini"
+              class="back"
+            />
+            <div class="add-to-basket-icon">
+              <img
+                src="icons /shopping-cart-white.svg"
+                alt="add to cart"
+                class="front"
+              />
+              <img
+                src="icons /shopping-cart.svg"
+                alt="add to cart"
+                class="back"
+              />
+            </div>
+          </div>
+
+          <div class="product-info">
+            <p class="product-name">Isla Balconette Bikini</p>
+            <p class="product-price">49,00€</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <!-- Footer Menu -->
+      <section class="footer-menu">
+        <div class="footer-column">
+          <h4>ABOUT US</h4>
+          <ul class="footer-links">
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5>CUSTOMER CARE</h5>
+          <ul class="footer-links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h6>LEGAL</h6>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Copyrights -->
+      <section class="copyright-section">
+        <p>&copy; 2024 Maré Swimwear</p>
+      </section>
+    </footer>
+  </body>
+</html>
